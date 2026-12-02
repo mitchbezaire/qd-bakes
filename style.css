@@ -333,3 +333,43 @@ footer a{
     color:#666;
     line-height:1.5;
 }
+/* =========================
+   QUICK LINKS
+========================= */
+
+.quick-links{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin:25px 0;
+}
+
+.quick-links a{
+    background:#d9b45f;
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:999px;
+    font-weight:600;
+    transition:.2s ease;
+}
+
+.quick-links a:hover{
+    background:#c79c4a;
+}
+
+/* =========================
+   BACK TO TOP
+========================= */
+
+.back-top{
+    text-align:center;
+    margin-top:30px;
+}
+
+.back-top a{
+    text-decoration:none;
+    color:#c79c4a;
+    font-weight:600;
+}
